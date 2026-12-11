@@ -16,8 +16,8 @@ for (const dispatcher of ['ОбработатьВызовИнструмента'
 }
 const pkg=JSON.parse(readFileSync(new URL('package.json',root),'utf8'));
 assert.equal(pkg.version,'6.3.0');
-assert(source.includes('Инфо.Вставить("version", "6.3.0")'));
-assert(source.includes('Инфо.Вставить("mcp_server_version", "6.3.0")'));
+assert(source.includes('Инфо.Вставить("version", "6.3.0-corp.1")'));
+assert(source.includes('Инфо.Вставить("mcp_server_version", "6.3.0-corp.1")'));
 
 async function rpc(messages,config={}) {
   const env={...process.env};
